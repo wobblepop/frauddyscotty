@@ -3,7 +3,7 @@
   "title": "Chicken Whispering",
   "subtitle": "A smart, dumb, and maybe insane guide to understanding and using artificial intelligence.",
   "author": "Scott DuHadway",
-  "generated": "2026-11-20",
+  "generated": "2026-12-17",
   "kdf": {
     "name": "PBKDF2",
     "hash": "SHA-256",
@@ -12,80 +12,80 @@
   "codes": [
     {
       "label": "group1",
-      "salt": "1nqZqUS9yyd7mGBC/svL5Q==",
-      "iv": "uuXTL7WS9Si/2omP",
-      "wrapped": "GyBTf0rHBpL+ukCrB4DsVNJzen0Xj3ZoiJvYSRCsQOt8CMz+12X+imATp35xyqUO"
+      "salt": "XQN8qOQRIUZH4upjQbJ1Fw==",
+      "iv": "FMY19OGZMECdMwu+",
+      "wrapped": "6CvrNa5iEER6Hn/ht/HQDgaKCmusCVEBNcohMKTvMu3UNLEHXTzsGlhLYh0vTkJC"
     },
     {
       "label": "group2",
-      "salt": "FgnO9jL6nzwyD3Q0R/QYvQ==",
-      "iv": "stHiftNQYCReXnrh",
-      "wrapped": "pwEn+XRsXH/18OCWlvn6rZzt/pMrnD0OHrlLu74/9QofFTjSqHjV3dX1OlZp26yW"
+      "salt": "lg4Bie62Qjo8McQIb0hCrg==",
+      "iv": "VqxSvk8bgLFTtC4n",
+      "wrapped": "QtTrT0aAyh1WdONPsaghKWryUgQktJ9oGWD/iaGoE9AmUzSd9NoggPxykSRHn21s"
     },
     {
       "label": "group3",
-      "salt": "megmNPP6mEzXHxgwICvsuA==",
-      "iv": "hmNyUOKLMPWzKTKm",
-      "wrapped": "sviXCUmCnt1ze8G71SDZr+jhnCwGHlrBliiX2VCoyWV0wvNr1doXtipqzmW0SQFJ"
+      "salt": "awLsLVBIpWoVUpByBfzFQw==",
+      "iv": "73fm9EA/fOjzT5SF",
+      "wrapped": "ncuIA/g9BWfVufHS+wIWBxEqMKMPedH5ePCO2IVhB85HVkPHDFGV5IhdHjlF68fa"
     },
     {
       "label": "group4",
-      "salt": "t5D0KTtCdUryQouetP49qg==",
-      "iv": "U65ZfVT4qjsJO4DR",
-      "wrapped": "uDwguXquA5JzwXW89M9YATnBpOdeTarlbcQbitihuiz0aojCv7sOKXTc9sOj2NMx"
+      "salt": "NqYO1jUZk2fJj7bzDsaagg==",
+      "iv": "aVGfFt/Wpun6p3bN",
+      "wrapped": "ytOGlfgW3zb3wCZZmDjE/FajduZMJ0xMKLjlxwaNjLPyooD4POQlW+hfQCKwEEPe"
     },
     {
       "label": "group5",
-      "salt": "pryb76YEaXVpkhB6UXXjKw==",
-      "iv": "NOuz0L066wDTynri",
-      "wrapped": "KeFKrBgSCtNyjWN+oSFfmV3kMQ2h2bEul3F1BlOUuLPy9A/KmMPp34LBEPckkNm+"
+      "salt": "FXq4V7J5EeIdAu5UDUhtaQ==",
+      "iv": "4/8YSA9lGpUsr3wP",
+      "wrapped": "4bE+/bDW9S6yWpKSE2K33DyJBZD/a2iifG+0H5pytKZAx2KfQpP+onBB/bZj/FQJ"
     },
     {
       "label": "group6",
-      "salt": "odcxraZpd2fqE1RFjZQbGQ==",
-      "iv": "OMHHVgMcrV2YcLKe",
-      "wrapped": "E5i7YUlXUVoSdiw+vNECUdrnmYOX5RuQM1ZkaNse91Kl79QiGYJKelYbHaxdw1oX"
+      "salt": "CZHN7jOk9PJQTaetuB0VWg==",
+      "iv": "sN05WsNQX7WFDcol",
+      "wrapped": "GfkKlVQDBpG6Y6Q5PwUzbtcLX5zoUCnYP1d1x7Ps2G26NeJsez4mW/mEIc39TAcp"
     },
     {
       "label": "group7",
-      "salt": "6t3KXjhxZ1MhPlboNtj8yg==",
-      "iv": "1rBNaTJS8r58HO3h",
-      "wrapped": "hOapBKJwCjFjfb8ZUa7oxEhhhJKmcdKzN2BqvNjguv/bfX7R/I2GFU5yuoglO0DB"
+      "salt": "zCdgf6NHvPy5fD73GlX0Kw==",
+      "iv": "BIjP8w6YdU82H83p",
+      "wrapped": "tdnkPF6qPfa0WZnzTaIqcOjaLxvv6ru1YBKsIHfQtUBsNflxL+NT6VTK1XoMFAsv"
     },
     {
       "label": "students1",
-      "salt": "I52d79q2923zmLcFEeUu6A==",
-      "iv": "J36PA4tZrskXtsl6",
-      "wrapped": "+NbCewv14A/fxPqqQGoD4nqs/XvO++m/M7uD8AmkNbS04lU+ub7Q1UZ0vBm8QxOp"
+      "salt": "TB9LM6HFZ51N25Wi7+pHwA==",
+      "iv": "je2CJeMQ6muCh4T+",
+      "wrapped": "7dZv5K59BXy2AMvbj8Kg8vr+Yl+HlkjPF6AX1opLukeU4BPxAQbjIjUZfJsQshS/"
     },
     {
       "label": "appropriate-textbook",
-      "salt": "AsZMx+UrD4tWafLXOGZOtQ==",
-      "iv": "2QzoC2tV063cW+3F",
-      "wrapped": "ZFBDFCa7ay/oyFqDJtMPp86WW4W+VoBmANrEDJu8CEChlsJwwygNx2DmKnuIYVah"
+      "salt": "l6+3jJR8+48NYnDn2zNqiQ==",
+      "iv": "/6czggve0ciGbh60",
+      "wrapped": "Cq/hEm6GezZ3Rs8Cd6wpjsLiZnX4TRZX6/Una0e0sUkyF6s8OTa7Fhjljr9ZG9zw"
     },
     {
       "label": "unhinged-textbook",
-      "salt": "8UVU6rFkWbNcv2B0yw90hg==",
-      "iv": "FleAZAXjhEI+EAbK",
-      "wrapped": "qyx7bSTyQJt5AE98MhNYNCzpKYk7pXEcdhrZRv5yCrUTHWqRZ54ywMETvdBvYvVi"
+      "salt": "UkaRkdrdqnLWv4B6fR57Gg==",
+      "iv": "+rmCj/6V2ONhTC2r",
+      "wrapped": "+MGllrsljw6EMZrnzkdIyhCHXl4oIBpC8tVZ2rWyebpTHzWs+DWo5UsnTWiE4EI6"
     }
   ],
   "files": {
     "html": {
       "path": "html.bin",
-      "size": 8482779,
-      "v": "6729c83377c9d0e6"
+      "size": 8980575,
+      "v": "d8656151a7d8a6e9"
     },
     "pdf": {
       "path": "pdf.bin",
-      "size": 5886866,
-      "v": "e7e1a673c118714a"
+      "size": 6165124,
+      "v": "8f83d790da6fb0f6"
     },
     "epub": {
       "path": "epub.bin",
-      "size": 5585402,
-      "v": "2ef916c7543b080d"
+      "size": 5942806,
+      "v": "214af8964067b180"
     }
   },
   "logEndpoint": "https://formspree.io/f/xgobljap",
